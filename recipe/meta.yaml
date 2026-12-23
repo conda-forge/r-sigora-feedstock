@@ -3,7 +3,7 @@
 
 package:
   name: r-sigora
-  version: {{ version|replace('-', '_') }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 16c1884e145f53fbf121de7258c529e598f4ff52ff9e0e60b897337b8de1b5da
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
